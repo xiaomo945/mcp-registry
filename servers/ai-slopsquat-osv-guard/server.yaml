@@ -1,0 +1,21 @@
+name: ai-slopsquat-osv-guard
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: security
+  tags:
+    - security
+    - supply-chain
+    - slopsquatting
+    - osv
+    - npm
+    - pypi
+    - remote
+about:
+  title: AI SlopSquat & OSV License Guard
+  description: Read-only remote MCP server auditing npm and PyPI packages for AI-hallucinated slopsquatting (404 existence and 30-day age), OSV.dev CVEs, and copyleft license risks before installation.
+  icon: https://www.google.com/s2/favicons?domain=tryouraitools.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp
